@@ -1,0 +1,2 @@
+# Add runtime dependencies here as the project grows.
+pytest>=8.0.0

@@ -15,7 +15,6 @@ Core rules:
 - Keep approval flow menu/callback oriented.
 - Keep persistence in SQLite (`users`, `topics`, `channels`, `news`, `approvals`, `logs`).
 
-
 ## 3) Python Standards
 
 - Target Python 3.11+ (recommended).

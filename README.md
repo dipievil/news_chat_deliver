@@ -39,6 +39,24 @@ Main components:
     - `TELEGRAM_BOT_TOKEN`
     - other API tokens/keys as needed
 
+## CLI Quickstart
+
+Initialize the SQLite database and register a user/topic:
+
+```bash
+python -m news_chat_deliver init-db
+python -m news_chat_deliver users add --name "Alice" --telegram-id "123456"
+python -m news_chat_deliver topics add --user-id 1 --query "ai news"
+python -m news_chat_deliver topics list --user-id 1
+```
+
+Add a news item to a topic and list the user's feed:
+
+```bash
+python -m news_chat_deliver news add --topic-id 1 --title "Sample" --url "https://example.com"
+python -m news_chat_deliver news list --user-id 1
+```
+
 ## Main flow
 
 1. Cron runs every 1 hour.
